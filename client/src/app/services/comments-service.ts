@@ -8,7 +8,7 @@ import { Comment, CommentRequest } from '../models/commentModel';
   providedIn: 'root',
 })
 export class CommentsService {
-  private readonly apiUrl = 'http://localhost:3000/api/comments';
+  private readonly apiUrl = '  https://task-manager-api-05zu.onrender.com/api/comments';
   private http = inject(HttpClient);
 
   getCommentsByTask(taskId: number): Observable<Comment[]> {

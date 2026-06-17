@@ -9,7 +9,7 @@ import { Team } from "../models/teamModel";
 
 @Injectable({ providedIn: 'root' })
 export class TeamsService {
-  private readonly Url = 'http://localhost:3000/api/teams';
+  private readonly Url = '  https://task-manager-api-05zu.onrender.com/api/teams';
   private http = inject(HttpClient);
 
 

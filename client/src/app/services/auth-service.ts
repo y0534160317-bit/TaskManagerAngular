@@ -12,10 +12,9 @@ import { isPlatformBrowser } from '@angular/common';
   providedIn: 'root',
 })
 export class AuthService {
-  private readonly Url = 'http://localhost:3000/api/auth';
+  private readonly Url = 'https://task-manager-api-05zu.onrender.com/api/auth';
   private http = inject(HttpClient);
   private router = inject(Router);
-  
   private platformId = inject(PLATFORM_ID);
   
   private currentUserSubject: BehaviorSubject<User | null>;

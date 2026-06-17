@@ -8,7 +8,7 @@ import { map } from 'rxjs/operators'; // ✅ הוספת map
   providedIn: 'root',
 })
 export class TasksService {
-  private readonly Url = 'http://localhost:3000/api/tasks';
+  private readonly Url = '  https://task-manager-api-05zu.onrender.com/api/tasks';
   private http = inject(HttpClient);
 
   getTasks() {

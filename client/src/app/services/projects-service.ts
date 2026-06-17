@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root',
 })
 export class ProjectsService {
-  private readonly Url = 'http://localhost:3000/api/projects';
+  private readonly Url = '  https://task-manager-api-05zu.onrender.com/api/projects';
   private http = inject(HttpClient);
 
 
